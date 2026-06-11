@@ -1,0 +1,28 @@
+{
+  "name": "telegram-downloader",
+  "version": "1.0.0",
+  "description": "A simple Telegram downloader to download media specially videos",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx --env-file=.env src/app.ts"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-downloader",
+    "downloader"
+  ],
+  "author": "Mofassa",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2",
+    "cli-progress": "^3.12.0",
+    "telegram": "^2.26.22"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
